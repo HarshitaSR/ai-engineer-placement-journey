@@ -1,1 +1,1 @@
-# ai-engineer-placement-journey
+# tech_journal
